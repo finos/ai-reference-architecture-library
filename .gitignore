@@ -9,6 +9,7 @@ website/.docusaurus
 .cache-loader
 
 # misc
+.env
 .venv
 .DS_Store
 .env.local
